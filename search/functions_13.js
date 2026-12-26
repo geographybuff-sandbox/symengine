@@ -1,0 +1,28 @@
+var searchData=
+[
+  ['sdiff_1576',['sdiff',['../namespaceSymEngine.html#a79ff5807a80555b1343b4c979de08081',1,'SymEngine']]],
+  ['sec_1577',['sec',['../namespaceSymEngine.html#a1280c0eb2190b232417b28834809ea2c',1,'SymEngine']]],
+  ['sec_1578',['Sec',['../classSymEngine_1_1Sec.html#ab9d18d505391a812c5e29df15876a773',1,'SymEngine::Sec']]],
+  ['sech_1579',['Sech',['../classSymEngine_1_1Sech.html#a8d5744618f48b48de219cf1c833e078d',1,'SymEngine::Sech']]],
+  ['sech_1580',['sech',['../namespaceSymEngine.html#a6d0cb826d284dceb27c6bc217b681070',1,'SymEngine']]],
+  ['series_5fatan_1581',['series_atan',['../classSymEngine_1_1SeriesBase.html#a68b5b47c647a1bd91eff3d8714558f4c',1,'SymEngine::SeriesBase']]],
+  ['series_5fexp_1582',['series_exp',['../classSymEngine_1_1SeriesBase.html#ac3a615df9a5edbc70fa26543023873be',1,'SymEngine::SeriesBase']]],
+  ['series_5flog_1583',['series_log',['../classSymEngine_1_1SeriesBase.html#ac5cec2cd3a25548f07131fef12865939',1,'SymEngine::SeriesBase']]],
+  ['sign_1584',['sign',['../namespaceSymEngine.html#ad5844e4067005eceb49be531a4629528',1,'SymEngine']]],
+  ['sign_1585',['Sign',['../classSymEngine_1_1Sign.html#aeb701a099a36170a2013f0fd4a8fd179',1,'SymEngine::Sign']]],
+  ['sin_1586',['Sin',['../classSymEngine_1_1Sin.html#aee129c34cd37f9a8494eb4ea58082a8f',1,'SymEngine::Sin']]],
+  ['sin_1587',['sin',['../namespaceSymEngine.html#a304fdb38deb40895076aa143ece4aaed',1,'SymEngine']]],
+  ['sinh_1588',['Sinh',['../classSymEngine_1_1Sinh.html#a1d2aeac098715878ed37c5a36a8bd050',1,'SymEngine::Sinh']]],
+  ['sinh_1589',['sinh',['../namespaceSymEngine.html#a191096b12b06310537ae371049540cc4',1,'SymEngine']]],
+  ['sqrt_1590',['sqrt',['../namespaceSymEngine.html#a3fed2bc2a99f9d70b4dd04ae0320d32b',1,'SymEngine']]],
+  ['ssubs_1591',['ssubs',['../namespaceSymEngine.html#ae459921e036f06869a8d53b0f019c0c3',1,'SymEngine']]],
+  ['sub_1592',['sub',['../namespaceSymEngine.html#a939f8f7488fcc2688257c73240ac26a2',1,'SymEngine::sub()'],['../classSymEngine_1_1Add.html#a939f8f7488fcc2688257c73240ac26a2',1,'SymEngine::Add::sub()'],['../classSymEngine_1_1RealDouble.html#aa42ea671572093215ada36128bfeceb7',1,'SymEngine::RealDouble::sub()'],['../classSymEngine_1_1Rational.html#aa2b730c15c596c08ad385d6465d7213d',1,'SymEngine::Rational::sub()'],['../classSymEngine_1_1Number.html#add7faf85931fc31190cb5434f7efb9a0',1,'SymEngine::Number::sub()'],['../classSymEngine_1_1Integer.html#a64607c65ebefd85c301487e70c5d4788',1,'SymEngine::Integer::sub()'],['../classSymEngine_1_1ComplexDouble.html#a37a17f0d283243bc01315afcc112d1ea',1,'SymEngine::ComplexDouble::sub()'],['../classSymEngine_1_1Complex.html#a4ec66dd48f90efcab751ec8a973ec6f3',1,'SymEngine::Complex::sub()']]],
+  ['subcomp_1593',['subcomp',['../classSymEngine_1_1ComplexDouble.html#a927ebcaa803a4aebef19736a4644cc76',1,'SymEngine::ComplexDouble::subcomp()'],['../classSymEngine_1_1Complex.html#a0a033bc70f5bd427da77081aeea252bc',1,'SymEngine::Complex::subcomp(const Complex &amp;other) const'],['../classSymEngine_1_1Complex.html#aeb60a577d69eda847e483e6f42ae6540',1,'SymEngine::Complex::subcomp(const Rational &amp;other) const'],['../classSymEngine_1_1Complex.html#a77d6b284b84bb1120559d798657055e6',1,'SymEngine::Complex::subcomp(const Integer &amp;other) const'],['../classSymEngine_1_1ComplexDouble.html#a4d06051c5bdc23aa04928b6a84e4272b',1,'SymEngine::ComplexDouble::subcomp(const Integer &amp;other) const'],['../classSymEngine_1_1ComplexDouble.html#aadc2f1cf19de4f18b10888c87e385090',1,'SymEngine::ComplexDouble::subcomp(const Rational &amp;other) const'],['../classSymEngine_1_1ComplexDouble.html#a03c028683dc28d35792c598b0b12765a',1,'SymEngine::ComplexDouble::subcomp(const RealDouble &amp;other) const'],['../classSymEngine_1_1ComplexDouble.html#a836c8372699027accd3f43b414f4ea64',1,'SymEngine::ComplexDouble::subcomp(const Complex &amp;other) const']]],
+  ['subint_1594',['subint',['../classSymEngine_1_1Integer.html#a30b158769f71ab84ebb80838a79670d1',1,'SymEngine::Integer']]],
+  ['subnum_1595',['subnum',['../namespaceSymEngine.html#a3a4a9bd6c4580b3775e8852ff02b155b',1,'SymEngine']]],
+  ['subrat_1596',['subrat',['../classSymEngine_1_1Rational.html#ade84a7d3b4443b56e6250a28cc493154',1,'SymEngine::Rational::subrat(const Integer &amp;other) const'],['../classSymEngine_1_1Rational.html#ab7c86a8f0bd0b564b58171fca4ea87ab',1,'SymEngine::Rational::subrat(const Rational &amp;other) const']]],
+  ['subreal_1597',['subreal',['../classSymEngine_1_1RealDouble.html#a6379022080b67faa9fcb84196d0b5caa',1,'SymEngine::RealDouble::subreal(const Integer &amp;other) const'],['../classSymEngine_1_1RealDouble.html#ad0ddca9a32678124831c288739d44af2',1,'SymEngine::RealDouble::subreal(const RealDouble &amp;other) const'],['../classSymEngine_1_1RealDouble.html#a73835673fae3d83ebebc0078168fcbe9',1,'SymEngine::RealDouble::subreal(const Complex &amp;other) const'],['../classSymEngine_1_1RealDouble.html#ae15f882cb5ed440cab9907947d87cfa2',1,'SymEngine::RealDouble::subreal(const Rational &amp;other) const']]],
+  ['subs_1598',['subs',['../classSymEngine_1_1Expression.html#a706914d92af7503a26dc47203dfb0c25',1,'SymEngine::Expression::subs()'],['../classSymEngine_1_1Basic.html#a7a502ee14598f873fefff54fac433d48',1,'SymEngine::Basic::subs()']]],
+  ['symbol_1599',['Symbol',['../classSymEngine_1_1Symbol.html#a4f529e5ef736ff90187f024d05e5d12d',1,'SymEngine::Symbol']]],
+  ['symbol_1600',['symbol',['../namespaceSymEngine.html#a1f382b48b9cb214e1017d0e11fd3e6d6',1,'SymEngine']]]
+];
